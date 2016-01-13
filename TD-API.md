@@ -1,3 +1,23 @@
+ALTER PROCEDURE [dbo].[CNETGetPlansByCarrier]
+	-- Add the parameters for the stored procedure here
+	@carrierId int
+AS
+BEGIN
+	-- SET NOCOUNT ON added to prevent extra result sets from
+	-- interfering with SELECT statements.
+	SET NOCOUNT ON;
+	
+	select c.CarrierName, 
+		cp.PlanId, 
+		PlName.AtrValue as PlanName 
+	from CNET_Mobility.dbo.Carrier c 
+		inner join CNET_Mobility.dbo.Carrier_Plan cp on cp.CarrierId = c.CarrierId
+		left join CNET_Mobility.dbo.Plan_Details_ez PlName on cp.PlanId = PlName.PlanId and PlName.AtrId = 'P00001'
+	where c.CarrierId = @carrierId
+END
+
+=============================================================================================================
+
 ALTER PROCEDURE [dbo].[CNETGetGenericModels]
 AS
 BEGIN
