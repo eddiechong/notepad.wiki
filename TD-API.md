@@ -173,7 +173,7 @@ WifiHostpot: "Optional"
 }
 
 
-Get Plans by Devices (need to pass in DeviceId) - http://localhost:63726/CNET.svc/web/PlanByDevice?device=11169176&format=json
+Get Plans by Devices (need to pass in DeviceId) - http://localhost:63726/CNET.svc/web/PlanByDevice?device=000000000011086699&format=json
 
 
 {
