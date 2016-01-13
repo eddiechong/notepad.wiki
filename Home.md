@@ -1,6 +1,6 @@
 default Digital Content: exec [CNETGetDigitalContentNew] "3839AL",'en','C00221'
 
-<DigitalContentXML>
+`<DigitalContentXML>
   <images type="Brand logo">
     <imageCollection image-id="NoGroup" media-type="15" angle="No-Angle">
       <image mime-type="image/jpeg" url="https://d1w0x2adoh4nzy.cloudfront.net/c9/42/c9424104-5f99-424b-b78c-09b732fe08f4.jpg">
@@ -34,6 +34,5 @@ default Digital Content: exec [CNETGetDigitalContentNew] "3839AL",'en','C00221'
     <xml type="5" description="Key Selling Points" url="http://d1w0x2adoh4nzy.cloudfront.net/73/87/7387a579-081a-4712-8f41-96196021b4da.xml" />
     <xml type="14" description="Product Features" url="http://d1w0x2adoh4nzy.cloudfront.net/10/dc/10dcecc5-137d-458b-b482-4cd0e0ee0f45.xml" />
   </xmlCollection>
-</DigitalContentXML>
-
+</DigitalContentXML>`
 
