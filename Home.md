@@ -1,5 +1,6 @@
 default Digital Content: exec [CNETGetDigitalContentNew] "3839AL",'en','C00221'
 
+http://cdn.cnetcontent.com/6a/80/6a80d01c-ed56-4de3-970e-1d8337309e3b.jpg
 `<DigitalContentXML>
   <images type="Brand logo">
     <imageCollection image-id="NoGroup" media-type="15" angle="No-Angle">
